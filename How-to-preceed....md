@@ -9,3 +9,14 @@ Set the target `accuracy rate` and try to increase the rate.
 Start what you want to do. Something like this.
 
 > [add age feature](https://github.com/acio-o9/python-workspace/issues/5)
+
+# git flow
+
+## Commit Message
+
+```
+(feat|doc|bugfix|refact): commit messages
+
+[accuracy rate: 0.XXXXX]
+
+```
