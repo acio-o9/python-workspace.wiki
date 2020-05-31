@@ -15,7 +15,7 @@ Start what you want to do. Something like this.
 ## Commit Message
 
 ```
-(feat|doc|bugfix|refact): commit messages
+(feat|doc|bugfix|refact|add): commit messages
 
 [accuracy rate: 0.XXXXX]
 
