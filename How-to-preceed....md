@@ -15,8 +15,14 @@ Start what you want to do. Something like this.
 ## Commit Message
 
 ```
-(feat|doc|bugfix|refact|add): commit messages
+(feat|doc|bugfix|refact|add|deliver): commit messages
 
 [accuracy rate: 0.XXXXX]
-
 ```
+
+- `feat`: ⭐ for develop new feature
+- `doc`: 📝 for modify doccomment, document file
+- `bugfix`: 🐛 for modify unexpected process
+- `refact`: ♻️ for refactor code
+- `add`: ⭐ small modify. like `feat`
+- `deliver`: 📦 for ipynv file commit
