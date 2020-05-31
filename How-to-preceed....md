@@ -20,9 +20,9 @@ Start what you want to do. Something like this.
 [accuracy rate: 0.XXXXX]
 ```
 
-- `feat`: ⭐ for develop new feature
-- `doc`: 📝 for modify doccomment, document file
-- `bugfix`: 🐛 for modify unexpected process
-- `refact`: ♻️ for refactor code
-- `add`: ⭐ small modify. like `feat`
-- `deliver`: 📦 for ipynv file commit
+- `feat`: for develop new feature
+- `doc`: for modify doccomment, document file
+- `bugfix`: for modify unexpected process
+- `refact`: for refactor code
+- `add`: small modify. like `feat`
+- `deliver`: for ipynv file commit
